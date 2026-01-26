@@ -45,8 +45,18 @@
         "word": "grant",
         "meaning": "意指正式允許或給予某項權利或資金。",
         "biz_context": "The compensation committee agreed to grant the executives performance-based bonuses.",
-        "audioUrl": null,
+        "audioUrl": "blob:https://3z8mfpjmynppatocniglbtu7kmyzq8xzm8bn2qz1wgovmmcsg3-h858592233.scf.usercontent.goog/3899b967-fa15-43b9-99f1-2118dd2f552d",
         "sentenceAudioUrl": "blob:https://3z8mfpjmynppatocniglbtu7kmyzq8xzm8bn2qz1wgovmmcsg3-h858592233.scf.usercontent.goog/3c2f9cf6-7017-48d4-b163-ac1b05b785f5",
+        "derivatives": []
+      },
+      {
+        "id": "1769417781053",
+        "parentId": "1769415701069",
+        "word": "subsidiary",
+        "meaning": "附屬於母公司，且其營運受到母公司控制的企業實體。",
+        "biz_context": "The parent company decided to divest its non-core European subsidiary to streamline operations.",
+        "audioUrl": "blob:https://3z8mfpjmynppatocniglbtu7kmyzq8xzm8bn2qz1wgovmmcsg3-h858592233.scf.usercontent.goog/80056031-8855-4ee0-bd9c-093b0b14061f",
+        "sentenceAudioUrl": "blob:https://3z8mfpjmynppatocniglbtu7kmyzq8xzm8bn2qz1wgovmmcsg3-h858592233.scf.usercontent.goog/1e3d7740-9156-4e5f-a0ac-f12d5e5c4626",
         "derivatives": []
       }
     ]
